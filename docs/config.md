@@ -72,6 +72,16 @@ back to these environment variables.
 
 Codex stores "do not show again" flags for some UI prompts under the `[notice]` table.
 
+## Startup update checks
+
+`check_for_update_on_startup` controls whether Codex checks for new releases at
+startup and can surface the blocking update prompt. It now defaults to `false`.
+Set it to `true` in `~/.codex/config.toml` if you want automatic startup checks:
+
+```toml
+check_for_update_on_startup = true
+```
+
 ## Plan mode defaults
 
 `plan_mode_reasoning_effort` lets you set a Plan-mode-specific default reasoning
